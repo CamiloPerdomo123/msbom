@@ -16,6 +16,7 @@ El servicio permite gestionar productos y los materiales necesarios para su fabr
 * H2 Database
 * Spring Data
 * REST API
+* Spring Web Flux
 
 ---
 
